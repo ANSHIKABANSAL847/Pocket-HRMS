@@ -1,5 +1,5 @@
 {
-  "brand": { "mark": "P", "name": "Pocket", "highlight": "HRMS" },
+  "brand": { "mark": "P", "name": "MY", "highlight": "HRMS" },
   "nav": [
     { "zone": "shell", "href": "/", "label": "Home", "icon": "⌂" },
     { "zone": "attendance", "href": "/attendance", "label": "Attendance", "icon": "◷" },
