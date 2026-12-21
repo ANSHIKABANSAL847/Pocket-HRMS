@@ -1,0 +1,14 @@
+<header class="topbar">
+  <a href="/" class="brand">
+    <span class="brand-mark">{{brand.mark}}</span> {{brand.name}} <b>{{brand.highlight}}</b>
+  </a>
+  <div class="topbar-right">
+    {{#user}}
+    <span class="user">{{name}} <small>· {{roleLabel}}</small></span>
+    <a class="btn btn-ghost" href="/logout">Switch role</a>
+    {{/user}}
+    {{^user}}
+    <a class="btn btn-ghost" href="/login">Sign in</a>
+    {{/user}}
+  </div>
+</header>

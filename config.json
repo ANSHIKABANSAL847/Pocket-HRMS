@@ -1,0 +1,16 @@
+{
+  "brand": { "mark": "P", "name": "Pocket", "highlight": "HRMS" },
+  "nav": [
+    { "zone": "shell", "href": "/", "label": "Home", "icon": "⌂" },
+    { "zone": "attendance", "href": "/attendance", "label": "Attendance", "icon": "◷" },
+    { "zone": "payroll", "href": "/payroll", "label": "Salary & Payroll", "icon": "₹" },
+    { "zone": "onboarding", "href": "/onboarding", "label": "Onboarding", "icon": "✉", "roles": ["hr", "manager"] }
+  ],
+  "comingSoon": ["Leave", "Expenses", "Approvals", "Exit", "Reports", "Settings"],
+  "zones": {
+    "shell": { "app": "shell-app", "port": 3000, "color": "#2563eb" },
+    "attendance": { "app": "attendance-app", "port": 3001, "color": "#16a34a" },
+    "payroll": { "app": "payroll-app", "port": 3002, "color": "#d97706" },
+    "onboarding": { "app": "onboarding-app", "port": 3003, "color": "#c026d3" }
+  }
+}

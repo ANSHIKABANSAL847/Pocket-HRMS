@@ -1,0 +1,9 @@
+<nav class="sidebar">
+  {{#nav}}
+  <a href="{{href}}" class="nav-item{{#active}} active{{/active}}"><span class="nav-icon">{{icon}}</span>{{label}}</a>
+  {{/nav}}
+  <div class="nav-sep">Future zones</div>
+  {{#comingSoon}}
+  <span class="nav-item disabled">{{.}}</span>
+  {{/comingSoon}}
+</nav>
